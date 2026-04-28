@@ -2,15 +2,15 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --teal: #0a9396;
-  --teal-dark: #005f73;
-  --teal-light: #94d2bd;
-  --sand: #e9d8a6;
-  --coral: #ee9b00;
-  --coral-dark: #ca6702;
-  --text: #1a1a2e;
-  --text-muted: #4a5568;
-  --bg: #f0f9ff;
+  --teal: #b5832a;
+  --teal-dark: #7c4f10;
+  --teal-light: #f5d98a;
+  --sand: #fef3c7;
+  --coral: #c0392b;
+  --coral-dark: #922b21;
+  --text: #1a1208;
+  --text-muted: #5d4037;
+  --bg: #fffbf0;
   --white: #ffffff;
   --radius: 12px;
   --shadow: 0 4px 24px rgba(0,0,0,0.10);
@@ -41,7 +41,7 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
   justify-content: space-between;
   padding: 16px 40px;
-  background: rgba(0, 95, 115, 0.92);
+  background: rgba(124, 79, 16, 0.95);
   backdrop-filter: blur(8px);
 }
 
@@ -77,7 +77,7 @@ a { text-decoration: none; color: inherit; }
   position: relative;
   text-align: center;
   background:
-    linear-gradient(160deg, var(--teal-dark) 0%, var(--teal) 45%, #48cae4 100%);
+    linear-gradient(160deg, var(--teal-dark) 0%, var(--teal) 45%, #e8a020 100%);
   overflow: hidden;
 }
 
@@ -86,8 +86,8 @@ a { text-decoration: none; color: inherit; }
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 20% 80%, rgba(238,155,0,0.15) 0%, transparent 55%),
-    radial-gradient(ellipse at 80% 20%, rgba(0,95,115,0.4) 0%, transparent 55%);
+    radial-gradient(ellipse at 20% 80%, rgba(192,57,43,0.15) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 20%, rgba(124,79,16,0.4) 0%, transparent 55%);
 }
 
 /* animated wave shapes */
@@ -303,7 +303,7 @@ a { text-decoration: none; color: inherit; }
 .image-placeholder {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, var(--teal-light), var(--teal));
+  background: linear-gradient(135deg, var(--teal-light), var(--teal-dark));
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -433,7 +433,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ─── Getting There ──────────────────────────────────────────────────────────── */
 .getting-there {
-  background: linear-gradient(160deg, var(--teal-dark) 0%, var(--teal) 100%);
+  background: linear-gradient(160deg, var(--teal-dark) 0%, #b5832a 60%, #c0392b 100%);
 }
 
 .getting-there .section-tag {
